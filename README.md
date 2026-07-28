@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0066-plus-one) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0050-powx-n) |
 ## Array
 |  |
@@ -29,4 +31,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0001-two-sum) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
