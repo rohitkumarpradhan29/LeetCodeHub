@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0050-powx-n](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0066-plus-one) |
 | [0231-power-of-two](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0507-perfect-number) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Number Theory
@@ -30,10 +31,12 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0001-two-sum](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0001-two-sum) |
 | [0066-plus-one](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0066-plus-one) |
+| [0268-missing-number](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0268-missing-number) |
 ## Linked List
 |  |
 | ------- |
@@ -42,4 +45,13 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0268-missing-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
