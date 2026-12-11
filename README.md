@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Bit Manipulation
 |  |
 | ------- |
+| [0190-reverse-bits](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0190-reverse-bits) |
 | [0231-power-of-two](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0268-missing-number) |
 ## Binary Search
@@ -54,4 +55,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0268-missing-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0190-reverse-bits) |
 <!---LeetCode Topics End-->
