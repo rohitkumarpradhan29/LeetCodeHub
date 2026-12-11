@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0007-reverse-integer](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0066-plus-one) |
+| [0231-power-of-two](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0231-power-of-two) |
 | [0507-perfect-number](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0507-perfect-number) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Number Theory
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0002-add-two-numbers](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0231-power-of-two) |
 ## Array
 |  |
 | ------- |
@@ -36,4 +38,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0002-add-two-numbers) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/rohitkumarpradhan29/LeetCodeHub/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
